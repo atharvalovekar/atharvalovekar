@@ -15,7 +15,7 @@ that show what a new regulation will actually cost.
 | [CBAM Ready](https://github.com/atharvalovekar/cbam-ready) | EU carbon border cost calculator for Indian steel and aluminium exporters | At €80/t CO2, about €138–€196 per tonne of steel by 2034, depending on route |
 | [FeeWatch](https://github.com/atharvalovekar/feewatch) | Audits checkouts for hidden fees and CCPA dark patterns (Playwright) | Caught a ₹249 cart turning into ₹322 (+29.3%) on a test shop; automates 8 of 13 CCPA patterns |
 | [GoalFlow](https://github.com/atharvalovekar/goalflow) | Goal setting and performance tracking portal (React, Node, WebSockets) | 30+ REST endpoints, three roles, live dashboards |
-| [TrackPulse](https://github.com/atharvalovekar/IPDDM-SEPM) | Project tracking portal with AI-assisted delay analysis | Claude-based risk analysis with a rule-based fallback |
+| [TrackPulse](https://github.com/atharvalovekar/trackpulse) | Project tracking portal with AI-assisted delay analysis | Claude-based risk analysis with a rule-based fallback |
 | [BrainBeat](https://github.com/atharvalovekar/BrainBeat) | Team research: EEG–ECG seizure onset detection with decision-level fusion | KNN reaches 0.88 F1 on EEG (CHB-MIT) and 0.89 F1 on ECG (MIT-BIH) |
 
 Open source: fixed a macOS keystroke privacy issue in the [Clipy](https://github.com/clipy-recorder/clipy) screen recorder ([PR #159](https://github.com/clipy-recorder/clipy/pull/159), merged).
